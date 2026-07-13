@@ -125,7 +125,7 @@ function CameraModel() {
       <primitive
         ref={modelRef}
         object={scene}
-        scale={2}
+        scale={4}
         position={[0, 0, 0]}
       />
     </Float>
